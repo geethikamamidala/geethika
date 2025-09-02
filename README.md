@@ -13,7 +13,6 @@
 </div>
 
 
----
 
 
 ---
@@ -39,8 +38,6 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E44D26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
 
 
 
@@ -54,7 +51,6 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
-
 ### 🎥 **Projects **
 
 #### 🔐 CitizenAI *(May 2025 – July 2025)*
@@ -69,14 +65,6 @@
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=geethikamamidala&show_icons=true&count_private=true&hide_border=true&title_color=FF6347&icon_color=FF6347&text_color=c9d1d9&bg_color=0d1117&theme=radical" />
  
----
-
-### 📈 **The Contribution Graph**  
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=geethikamamidala&bg_color=0d1117&color=FF6347&line=FF6347&point=FFFFFF&area=true&hide_border=true" />
-</div>
-
 ---
 
 ### 🔗 **Connect With Me**
